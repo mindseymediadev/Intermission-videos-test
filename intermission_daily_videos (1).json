@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-31",
+  "start_date": "2027-01-01",
+  "entries": [
+    {
+      "date": "2027-01-01",
+      "youtube_id": "0HlLwG2xN_c",
+      "url": "https://www.youtube.com/watch?v=0HlLwG2xN_c",
+      "title": "The New Hunt for the Colossal Squid",
+      "creator": "Cleo Abram",
+      "duration_seconds": 1094,
+      "summary": "Explores how environmental DNA (eDNA) from a drop of seawater is transforming the search for elusive deep-sea creatures like the colossal squid and mapping unknown ocean biodiversity.",
+      "fallback_youtube_id": null
+    },
+    {
+      "date": "2027-01-02",
+      "youtube_id": "pJU-KYMREbQ",
+      "url": "https://www.youtube.com/watch?v=pJU-KYMREbQ",
+      "title": "Internet Vs Ocean: the essential wires we never think about",
+      "creator": "Map Men",
+      "duration_seconds": 619,
+      "summary": "Traces the history of long-distance communication from optical telegraphs to the 550+ undersea fiber-optic cables that physically carry the modern internet across oceans.",
+      "fallback_youtube_id": null
+    },
+    {
+      "date": "2027-01-03",
+      "youtube_id": "jkVtlvC3tPE",
+      "url": "https://www.youtube.com/watch?v=jkVtlvC3tPE",
+      "title": "The Vast Ancient Cities of Prehistoric Europe",
+      "creator": "Dan Davis History",
+      "duration_seconds": 1378,
+      "summary": "Examines the massive prehistoric megasites of the Cucuteni-Trypillia culture in Eastern Europe, questioning how they were organized and why they were intentionally burned and abandoned.",
+      "fallback_youtube_id": null
+    },
+    {
+      "date": "2027-01-04",
+      "youtube_id": "8VrgeLeruFo",
+      "url": "https://www.youtube.com/watch?v=8VrgeLeruFo",
+      "title": "Learn 10 Beginner Bushcraft & Survival Skills!",
+      "creator": "Ranger Survival and Field Craft",
+      "duration_seconds": 1561,
+      "summary": "Walks through ten practical fieldcraft skills—from improvised bow saws and Roycroft pack frames to solar ignition, flint and steel, and bow-drill fire making.",
+      "fallback_youtube_id": null
+    },
+    {
+      "date": "2027-01-05",
+      "youtube_id": "Zrv1EDIqHkY",
+      "url": "https://www.youtube.com/watch?v=Zrv1EDIqHkY",
+      "title": "The Oldest Unsolved Problem in Math",
+      "creator": "Veritasium",
+      "duration_seconds": 1893,
+      "summary": "Dives into the 2,000-year-old mystery of perfect numbers, Euclid and Euler's breakthroughs, Mersenne primes, and whether any odd perfect numbers exist.",
+      "fallback_youtube_id": null
+    },
+    {
+      "date": "2027-01-06",
+      "youtube_id": "n94vEP6C3lE",
+      "url": "https://www.youtube.com/watch?v=n94vEP6C3lE",
+      "title": "Cryogenics - Short Term Possibility or Pipe Dream?",
+      "creator": "Science Unbound",
+      "duration_seconds": 756,
+      "summary": "Breaks down the history, cellular damage, and economics of whole-body cryonics versus the real-world success of cryopreserving sperm and egg cells.",
+      "fallback_youtube_id": null
+    },
+    {
+      "date": "2027-01-07",
+      "youtube_id": "rj-G_gmFWtE",
+      "url": "https://www.youtube.com/watch?v=rj-G_gmFWtE",
+      "title": "Why Are There So Many Different Transmission Towers?",
+      "creator": "Practical Engineering",
+      "duration_seconds": 1357,
+      "summary": "Decodes the engineering behind overhead power lines—from voltage clearances and insulator lengths to tangent vs. dead-end towers and reconductoring.",
+      "fallback_youtube_id": null
+    },
+    {
+      "date": "2027-01-08",
+      "youtube_id": "s1NF5_DZBiM",
+      "url": "https://www.youtube.com/watch?v=s1NF5_DZBiM",
+      "title": "20 Cool Weird Tools You've Never Heard Of",
+      "creator": "ThioJoe",
+      "duration_seconds": 768,
+      "summary": "Showcases 20 niche, practical hand tools—such as split ring pliers, dial torque screwdrivers, UV resin pens, safety wire twisters, and thread checkers.",
+      "fallback_youtube_id": null
+    },
+    {
+      "date": "2027-01-09",
+      "youtube_id": "Xr4br9q5l7I",
+      "url": "https://www.youtube.com/watch?v=Xr4br9q5l7I",
+      "title": "Why Chernobyl Still Can't Be Fixed",
+      "creator": "TheDanocracy",
+      "duration_seconds": 1001,
+      "summary": "Covers the 1986 Chernobyl disaster, the liquidators who contained it, the 2025 drone strike that damaged the New Safe Confinement, and why the site remains an ongoing engineering challenge.",
+      "fallback_youtube_id": null
+    },
+    {
+      "date": "2027-01-10",
+      "youtube_id": "8Z1C7B98KEY",
+      "url": "https://www.youtube.com/watch?v=8Z1C7B98KEY",
+      "title": "11 Organ Systems of the Human Body (Made Easy!)",
+      "creator": "Siebert Science",
+      "duration_seconds": 2164,
+      "summary": "Organizes the 11 human organ systems into five functional groups, clearly explaining the major organs and core jobs of each system.",
+      "fallback_youtube_id": null
+    }
+  ]
+}
