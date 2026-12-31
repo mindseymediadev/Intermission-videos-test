@@ -4,6 +4,16 @@
   "start_date": "2027-01-01",
   "entries": [
     {
+      "date": "2026-12-31",
+      "youtube_id": "Cyxixzi2dgQ",
+      "url": "https://www.youtube.com/watch?v=Cyxixzi2dgQ",
+      "title": "YouTube 60fps Tester",
+      "creator": "Frame of Essence",
+      "duration_seconds": 60,
+      "summary": "Short 60fps playback test video used to verify smooth frame rendering and device display support.",
+      "fallback_youtube_id": null
+    },
+    {
       "date": "2027-01-01",
       "youtube_id": "0HlLwG2xN_c",
       "url": "https://www.youtube.com/watch?v=0HlLwG2xN_c",
